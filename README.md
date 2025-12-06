@@ -1,0 +1,2 @@
+# weekly assignment
+karibu grocerie
